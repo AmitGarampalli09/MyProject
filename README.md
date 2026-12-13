@@ -1,4 +1,4 @@
 # MyProject
-This is my First Project.
+This is my First Git Project.
 <br>
-Author - Amit
+Author - Amit Garampalli.
